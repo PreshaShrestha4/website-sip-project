@@ -1,0 +1,833 @@
+* {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* navigation bar............................................................................................ */
+
+.navbar {
+    height: 60px;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+
+/* navbar part.....box1 */
+
+.logo {
+    background-image: url("logo4.png");
+    background-size: cover;
+    height: 50px;
+    width: 100px;
+}
+
+.logo:hover {
+    border: 2px solid white;
+}
+
+
+/* navbar part.....remaining div's */
+
+.navbar a {
+    color: whitesmoke;
+    font-size: 1rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    border: 2.4px solid orange;
+    color: aqua;
+}
+
+
+/* next part babe......................................................................................... */
+
+
+/* content area first part................................................................................ */
+
+.content-area-first-part {
+    background-image: url("image5.png");
+    background-size: cover;
+    height: 820px;
+}
+
+
+/* next part babe......................................................................................... */
+
+
+/* content area second part................................................................................ */
+
+.about-us-heading {
+    height: 630px;
+    display: flex;
+    align-items: center;
+    background-color: #FFFFFF;
+}
+
+
+/* content area second part....box1 */
+
+.about-img {
+    height: 550px;
+    width: 210rem;
+    background-size: cover;
+    margin-left: 4.11rem;
+}
+
+
+/* content area second part....box2 */
+
+.about-text {
+    text-align: left;
+    margin-left: 5rem;
+    margin-right: 4rem;
+}
+
+.about-1 {
+    color: orangered;
+}
+
+.text-1 {
+    padding-top: 2rem;
+    color: #333333;
+}
+
+.hero-btn {
+    display: inline-block;
+    text-decoration: none;
+    color: black;
+    border: 1px solid black;
+    padding: 12px 34px;
+    margin-top: 1rem;
+    font-size: 14px;
+    background: transparent;
+    position: relative;
+    cursor: pointer;
+}
+
+.hero-btn:hover {
+    border: 1px solid #213555;
+    background: #213555;
+    transition: 0.5s;
+    color: #fff;
+}
+
+.about-text h5 {
+    padding-top: 1.5rem;
+    color: #4682B4;
+    text-decoration: underline;
+}
+
+.text-2 {
+    padding-top: 0.5rem;
+}
+
+.text-3 {
+    padding-top: 0.5rem;
+}
+
+.row {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: whitesmoke;
+}
+
+.about-col {
+    flex-basis: 39%;
+    background-color: #FDDDDE;
+    border-radius: 15px;
+    margin-bottom: 5%;
+    padding: 20px 12px;
+    box-sizing: border-box;
+    margin-top: 5%;
+}
+
+h3 {
+    text-align: center;
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+.about-col:hover {
+    box-shadow: 0 0 20px 0px red;
+}
+
+.row2 {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: whitesmoke;
+}
+
+.about-part {
+    flex-basis: 39%;
+    background-color: #FDDDDE;
+    border-radius: 15px;
+    margin-bottom: 5%;
+    padding: 20px 12px;
+    box-sizing: border-box;
+}
+
+h3 {
+    text-align: center;
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+.about-part:hover {
+    /* box-shadow: 0 0 20px 0px rgba(0, 0, 0, 0.3); */
+    box-shadow: 0 0 20px 0px red;
+}
+
+
+/* next part babe......................................................................................... */
+
+
+/* content area third part................................................................................ */
+
+.objectives-heading-0 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: whitesmoke;
+}
+
+.objectives-heading-0 h1 {
+    text-align: center;
+    padding-top: 1.5rem;
+    font-weight: bolder;
+    color: orangered;
+}
+
+
+/* context area third part....box1 */
+
+.objectives-heading {
+    height: 630px;
+    background-color: whitesmoke;
+    display: flex;
+    align-items: center;
+}
+
+.objectives-text {
+    text-align: left;
+    margin-left: 5rem;
+    margin-right: 2rem;
+}
+
+.objectives-text h2 {
+    color: olivedrab;
+}
+
+.o-text-1 {
+    padding-top: 2rem;
+}
+
+.objectives-img {
+    height: 550px;
+    width: 210rem;
+    background-size: cover;
+    margin-right: 4rem;
+}
+
+.objectives-heading iframe {
+    /* max-width: 100%;
+    border-radius: 18px;
+    padding: 5px; */
+    height: 550px;
+    width: 210rem;
+    background-size: cover;
+    margin-right: 4rem;
+}
+
+
+/* Learn More Button */
+
+.learn-more-button {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 20px;
+    text-decoration: none;
+    color: #fff;
+    background-color: #3498db;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, opacity 0.3s ease;
+    opacity: 0;
+    /* Initially set opacity to 0 for the fade-in effect */
+}
+
+.learn-more-button:hover {
+    background-color: #2980b9;
+}
+
+
+/* Animation */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+
+/* Apply the animation to the Learn More button */
+
+.learn-more-button.animation {
+    animation: fadeIn 0.8s ease-in-out forwards;
+}
+
+
+/* context area third part....box2 */
+
+.objectives-heading-2 {
+    height: 550px;
+    display: flex;
+    background-color: whitesmoke;
+    align-items: center;
+}
+
+.objectives-text-2 {
+    text-align: left;
+    margin-left: 2rem;
+    margin-right: 3rem;
+}
+
+.objectives-text-2 h2 {
+    color: olivedrab;
+}
+
+.o-text-2 {
+    padding-top: 2rem;
+}
+
+.objectives-img-2 {
+    height: 550px;
+    width: 210rem;
+    background-size: cover;
+    margin-left: 4.11rem;
+    border: 1px solid black;
+}
+
+
+/* context area third part....box3 */
+
+.objectives-heading-3 {
+    height: 620px;
+    background-color: whitesmoke;
+    display: flex;
+    align-items: center;
+}
+
+.objectives-text-3 {
+    text-align: left;
+    margin-left: 5rem;
+    margin-right: 2rem;
+}
+
+.objectives-text-3 h2 {
+    color: olivedrab;
+}
+
+.o-text-3 {
+    padding-top: 2rem;
+}
+
+.objectives-img-3 {
+    height: 550px;
+    width: 210rem;
+    background-size: cover;
+    margin-right: 4rem;
+}
+
+
+/* context area third part....box4 */
+
+.objectives-heading-4 {
+    height: 650px;
+    display: flex;
+    background-color: whitesmoke;
+    align-items: center;
+}
+
+.objectives-text-4 {
+    text-align: left;
+    margin-left: 2rem;
+    margin-right: 3rem;
+}
+
+.objectives-text-4 h2 {
+    color: olivedrab;
+}
+
+.o-text-4 {
+    padding-top: 2rem;
+}
+
+.objectives-img-4 {
+    height: 550px;
+    width: 210rem;
+    background-size: cover;
+    margin-left: 4.11rem;
+}
+
+
+/* next part babe....................................................................................... */
+
+
+/* content area fourth part............................................................................. */
+
+.ideate h1 {
+    text-align: center;
+    padding-top: 1.5rem;
+    font-weight: bolder;
+    background-color: #F2F2F2;
+    color: orangered;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    height: 650px;
+    margin-bottom: 1rem;
+    margin-bottom: 2.8rem;
+}
+
+.idea {
+    margin: 20px;
+    margin-left: 40px;
+    padding: 20px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    text-align: center;
+    background-color: wheat;
+}
+
+iframe {
+    max-width: 100%;
+    border-radius: 18px;
+    padding: 5px;
+}
+
+.idea p {
+    text-align: left;
+    margin-top: 15px;
+    padding: 5px;
+    background-color: #f9f9f9;
+}
+
+.ideate_part {
+    height: 740px;
+    background-color: #F2F2F2;
+}
+
+
+/* next part babe......................................................................................... */
+
+
+/* content area fifth part................................................................................ */
+
+.team-members-heading {
+    background-color: #E5E5E5;
+    color: orangered;
+}
+
+.team-members-heading h1 {
+    text-align: center;
+    padding-top: 1.5rem;
+    font-weight: bolder;
+}
+
+.team-members1 {
+    height: 340px;
+    width: 420px;
+    background-color: white;
+    margin-top: 15px;
+    padding-top: 10px;
+    padding-bottom: 30px;
+}
+
+.team-members2 {
+    height: 340px;
+    width: 420px;
+    background-color: white;
+    margin-top: 15px;
+    padding-top: 10px;
+    padding-bottom: 30px;
+}
+
+.team-members3 {
+    height: 340px;
+    width: 420px;
+    background-color: white;
+    margin-top: 15px;
+    padding-top: 10px;
+    padding-bottom: 30px;
+}
+
+.team-members4 {
+    height: 340px;
+    width: 420px;
+    background-color: white;
+    margin-top: 15px;
+    padding-top: 10px;
+    padding-bottom: 30px;
+}
+
+.team-members5 {
+    height: 340px;
+    width: 420px;
+    background-color: white;
+    margin-top: 15px;
+    padding-top: 10px;
+    padding-bottom: 30px;
+}
+
+.team-members6 {
+    height: 340px;
+    width: 420px;
+    background-color: white;
+    margin-top: 15px;
+    padding-top: 10px;
+    padding-bottom: 30px;
+}
+
+.team-members {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #E5E5E5;
+    height: 890px;
+}
+
+.team-members a {
+    padding-left: 15px;
+}
+
+
+/* content area second part.........box3 */
+
+.shopping-section3-image {
+    background-size: cover;
+    height: 260px;
+    margin-top: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.shopping-section3-content {
+    margin-left: 1rem;
+    margin-right: 1rem;
+    margin-top: 1rem;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* content area fifth part.........box1*/
+
+.team-members1-image {
+    background-size: cover;
+    height: 260px;
+    margin-top: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.team-members1-content {
+    margin-left: 1rem;
+    margin-right: 1rem;
+    margin-top: 1rem;
+}
+
+
+/* content area fifth part.........box2*/
+
+.team-members2-image {
+    background-size: cover;
+    height: 260px;
+    margin-top: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.team-members2-content {
+    margin-left: 1rem;
+    margin-right: 1rem;
+    margin-top: 1rem;
+}
+
+
+/* content area fifth part.........box3*/
+
+.team-members3-image {
+    background-size: cover;
+    height: 260px;
+    margin-top: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.team-members3-content {
+    margin-left: 1rem;
+    margin-right: 1rem;
+    margin-top: 1rem;
+}
+
+
+/* content area fifth part.........box4*/
+
+.team-members4-image {
+    background-size: cover;
+    height: 260px;
+    margin-top: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.team-members4-content {
+    margin-left: 1rem;
+    margin-right: 1rem;
+    margin-top: 1rem;
+}
+
+
+/* content area fifth part.........box5*/
+
+.team-members5-image {
+    background-size: cover;
+    height: 260px;
+    margin-top: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.team-members5-content {
+    margin-left: 1rem;
+    margin-right: 1rem;
+    margin-top: 1rem;
+}
+
+
+/* content area fifth part.........box6*/
+
+.team-members6-image {
+    background-size: cover;
+    height: 260px;
+    margin-top: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.team-members6-content {
+    margin-left: 1rem;
+    margin-right: 1rem;
+    margin-top: 1rem;
+}
+
+
+/* next part babe................................................................. */
+
+
+/* footer part................................................................... */
+
+
+/* footer first part..... */
+
+.footer-first {
+    background-color: rgb(99, 97, 97);
+    height: 50px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+}
+
+.footer-first a {
+    color: white;
+}
+
+.footer-first:hover {
+    background-color: orange;
+}
+
+
+/* footer second part........... */
+
+.footer-second {
+    background-color: rgb(75, 74, 74);
+    color: white;
+    height: 220px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.tag p {
+    font-weight: bold;
+    margin-top: 50px;
+}
+
+.tag a {
+    text-decoration: none;
+    color: whitesmoke;
+    display: block;
+    margin-top: 15px;
+    font-size: 0.92rem;
+}
+
+.tag a:hover {
+    text-decoration: underline;
+    color: whitesmoke;
+}
+
+
+/* footer third part............ */
+
+.footer-third {
+    height: 100px;
+    background-color: rgb(75, 74, 74);
+    border-top: 1px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-third a {
+    background-image: url(logo4.png);
+    background-size: cover;
+    height: 65px;
+    width: 145px;
+}
+
+.ll {
+    padding-left: 50px;
+    color: whitesmoke;
+    font-size: 1rem;
+}
+
+
+/* footer fourth part............ */
+
+.footer-fourth {
+    background-color: #090909;
+    height: 39px;
+    color: white;
+    font-size: 0.8rem;
+    text-align: center;
+    padding-top: 23px;
+    font-weight: bold;
+}
+
+.footer-fourth p {
+    text-align: center;
+    padding-top: 8px;
+}
+
+
+/* FAQ section */
+
+.faq-section {
+    padding: 50px 20px;
+    text-align: left;
+}
+
+.faq-item {
+    margin-bottom: 30px;
+}
+
+.faq-item h2 {
+    font-size: 1.5rem;
+    color: #3498db;
+}
+
+.faq-item p {
+    font-size: 1rem;
+    color: #333;
+}
+
+
+/* Style links within the FAQ */
+
+.faq-item a {
+    color: #3498db;
+}
+
+.faq-item a:hover {
+    text-decoration: underline;
+}
+
+.tech h1 {
+    color: red;
+    padding-bottom: 30px;
+}
+
+.tech {
+    margin: auto;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 20px;
+    background-color: rgb(99, 173, 173);
+}
+
+.tech-col {
+    flex-basis: 28%;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    position: relative;
+    overflow: hidden;
+}
+
+.tech-col img {
+    width: 100%;
+    display: block;
+}
+
+.layer {
+    background: transparent;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: 0.5sec;
+}
+
+.layer:hover {
+    background: #f5efe780;
+    cursor: pointer;
+}
+
+.layer h3 {
+    width: 100%;
+    font-weight: 500;
+    color: black;
+    font-size: 26px;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%);
+    position: absolute;
+    opacity: 0;
+    transition: 0.5s;
+}
+
+.layer:hover h3 {
+    bottom: 49%;
+    opacity: 1;
+}
+
+.row3 {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.row4 {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.row5 {
+    display: flex;
+    justify-content: space-evenly;
+}
